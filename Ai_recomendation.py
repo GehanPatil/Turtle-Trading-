@@ -513,7 +513,7 @@ def create_overview_excel(all_stocks_results):
 
 # Streamlit App
 def main():
-    st.title("Multi-Stock Turtle Trading Backtest App")
+    st.title("Turtle Trading Backtest App")
     st.markdown("*Upload multiple stocks and compare exit strategies across your portfolio*")
     
     st.sidebar.header("User Inputs")
@@ -723,4 +723,5 @@ def main():
                     )
 
 if __name__ == "__main__":
+
     main()
